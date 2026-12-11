@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guess What?</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        background: black;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 65px;
+        margin-bottom: 35px;
+    }
+
+    button {
+        padding: 20px 50px;
+        font-size: 30px;
+        font-weight: bold;
+        background: white;
+        color: black;
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+        transition: 0.2s;
+    }
+
+    button:hover {
+        background: yellow;
+        transform: scale(1.1);
+    }
+
+    #answer {
+        display: none;
+        font-size: clamp(55px, 12vw, 120px);
+        font-weight: 900;
+        color: yellow;
+        margin-top: 30px;
+    }
+</style>
+</head>
+
+<body>
+
+    <h1>GUESS WHAT?</h1>
+
+    <button onclick="reveal()">WHAT?</button>
+
+    <div id="answer">CHICKEN BUTT! 🐔</div>
+
+    <script>
+        function reveal() {
+            document.getElementById("answer").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
